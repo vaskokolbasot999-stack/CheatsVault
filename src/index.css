@@ -1,0 +1,60 @@
+@tailwind base;
+  @tailwind components;
+  @tailwind utilities;
+
+  @layer base {
+    :root {
+      --background: 222 47% 4%;
+      --foreground: 210 40% 98%;
+
+      --card: 222 47% 7%;
+      --card-foreground: 210 40% 98%;
+
+      --popover: 222 47% 6%;
+      --popover-foreground: 210 40% 98%;
+
+      --primary: 263 70% 60%;
+      --primary-foreground: 210 40% 98%;
+
+      --secondary: 189 85% 55%;
+      --secondary-foreground: 222 47% 11%;
+
+      --muted: 217 33% 17%;
+      --muted-foreground: 215 20% 65%;
+
+      --accent: 142 76% 50%;
+      --accent-foreground: 222 47% 11%;
+
+      --destructive: 0 84% 60%;
+      --destructive-foreground: 210 40% 98%;
+
+      --border: 217 33% 17%;
+      --input: 217 33% 17%;
+      --ring: 263 70% 60%;
+
+      --radius: 0.75rem;
+      
+      /* Game-specific colors */
+      --cs2: 38 92% 50%;
+      --fortnite: 271 76% 53%;
+      --valorant: 0 0% 100%;
+      --fivem: 142 76% 50%;
+      
+      /* Premium accents */
+      --gold: 45 100% 51%;
+      --platinum: 240 5% 84%;
+    }
+  }
+
+  @layer base {
+    * {
+      @apply border-border;
+    }
+    body {
+      @apply bg-background text-foreground;
+      background-image: 
+        radial-gradient(at 0% 0%, hsl(263 70% 20% / 0.3) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, hsl(189 85% 25% / 0.2) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, hsl(142 76% 20% / 0.2) 0px, transparent 50%);
+    }
+  }

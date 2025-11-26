@@ -1,0 +1,2 @@
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS telegram_username TEXT;
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS discord_tag TEXT;
